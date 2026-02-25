@@ -1,0 +1,21 @@
+# Node
+node_modules/
+.next/
+out/
+build/
+.env*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
+.vscode/
